@@ -49,5 +49,5 @@
 
 ### Miscellaneous
 
-* Introduction to state-of-the-art simulation methods for rigid bodies, deformable solids and fluids in the area of visual computing: [physics-simulation](https://github.com/InteractiveComputerGraphics/physics-simulation)
+* Introduction to state-of-the-art simulation methods for rigid bodies, deformable solids and fluids in the area of visual computing: [physics-simulation](https://learn.physics-simulation.org)
 * A C++ header-only library to define generic parameters: [GenericParameters](https://github.com/InteractiveComputerGraphics/GenericParameters)
