@@ -14,7 +14,8 @@
 
 ### Position-Based Dynamics (PBD)
 
-* [PositionBasedDynamics](https://github.com/InteractiveComputerGraphics/PositionBasedDynamics)
+* An open-source PBD simulation framework: [PositionBasedDynamics](https://github.com/InteractiveComputerGraphics/PositionBasedDynamics)
+* A PBD tutorial (course notes and slides): [PBD tutorial](https://pbd-tutorial.physics-simulation.org/)
 
 ### Finite Element Method (FEM)
 
